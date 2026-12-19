@@ -3,54 +3,128 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ShotDrop</title>
-  <meta name="description" content="Record ProRes on your iPhone and have it land on your Mac or another iPhone while you shoot.">
+  <title>ShotDrop: film on iPhone, saved on your Mac</title>
+  <meta name="description" content="Record ProRes, HEVC or H.264 on your iPhone and have it saved on your Mac or another iPhone while you shoot.">
+  <meta property="og:title" content="ShotDrop: film on iPhone, saved on your Mac">
+  <meta property="og:description" content="Record ProRes, HEVC or H.264 on your iPhone and have it saved on your Mac or another iPhone while you shoot.">
+  <meta property="og:image" content="https://gbeni-wealth.github.io/shotdrop-site/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#2d4779">
   <link rel="icon" href="favicon.png">
+  <link rel="preload" href="fonts/sofia-sans-semi-condensed.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <nav>
-    <a href="./" aria-current="page">ShotDrop</a>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<div class="scene hero">
+<header class="site-header wrap">
+  <a class="brand" href="./" aria-current="page"><img src="icon.png" width="40" height="40" alt="">ShotDrop</a>
+  <nav aria-label="Main">
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy</a>
   </nav>
+</header>
 
-  <img class="icon" src="icon.png" alt="ShotDrop app icon">
-  <h1>Shoot on iPhone. It lands on your Mac.</h1>
-  <p class="lead">ShotDrop records ProRes, HEVC or H.264 on your iPhone and sends it to your Mac over Wi-Fi while you're still recording. When you stop, the take is already one finished .mov on your Mac or external drive. No Mac? Send to a second iPhone instead.</p>
-
-  <div class="buttons">
-    <!-- TODO: link to the App Store once the iPhone app is live -->
-    <span class="button" aria-disabled="true">iPhone app coming soon</span>
-    <a class="button secondary" href="https://github.com/gbeni-wealth/prores-drop-site/releases/latest/download/ShotDrop-mac.zip">Download for Mac</a>
+<div class="hero-grid wrap">
+    <div class="copy">
+      <h1>Keep filming. It’s <span class="sending">already sending.</span></h1>
+      <p class="lead">ShotDrop records on your iPhone and saves the take on your Mac while you shoot. When you stop, it’s one finished .mov.</p>
+      <a class="button" href="https://github.com/gbeni-wealth/shotdrop-site/releases/latest/download/ShotDrop-mac.zip">Download for Mac</a>
+      <p class="after">Free, for macOS 15 or later. The iPhone app is coming to the App Store.</p>
+    </div>
+    <div class="phone">
+      <img class="scenery" src="img/hero.webp" srcset="img/hero-small.webp 1920w, img/hero.webp 3840w" sizes="(max-width: 940px) 1920px, 3200px" width="3840" height="2640" alt="" fetchpriority="high">
+      <span class="scrim"></span>
+      <img class="screen" src="img/screen-recording.webp" width="800" height="1738" alt="ShotDrop recording a mountain lake on iPhone. A bar shows 588 of 617 MB already sent to a MacBook Pro.">
+    </div>
   </div>
-  <p class="note">The iPhone app records; the free Mac app (macOS 15 or later) or a second iPhone in Receive mode receives.</p>
+</div>
 
-  <h2>How it works</h2>
-  <ol class="steps">
-    <li>Open ShotDrop on your Mac and choose where takes should be saved: this Mac, an external drive or any folder.</li>
-    <li>Pair your iPhone once by scanning the QR code on the Mac (or typing the 6-digit code).</li>
-    <li>Hit record. The iPhone sends your footage in short pieces as it records and the Mac joins them into one file, without re-encoding.</li>
-  </ol>
+  <section class="setup wrap">
+    <h2>Pair once, then just press record</h2>
+    <ol>
+      <li><div><h3>Choose where takes go</h3><p>Open ShotDrop on your Mac and pick a folder, on the Mac itself or on an external drive.</p></div></li>
+      <li><div><h3>Scan the code</h3><p>Point your iPhone at the QR code on the Mac, or type the 6-digit code. You only do this the first time.</p></div></li>
+      <li><div><h3>Film</h3><p>Footage travels in short pieces as you record. The Mac joins them into one file without re-encoding, and each piece is deleted from the iPhone only after the Mac confirms it’s saved.</p></div></li>
+    </ol>
+  </section>
 
-  <h2>Built for shooting</h2>
-  <div class="grid">
-    <div class="card"><h3>ProRes, HEVC, H.264</h3><p>HD or 4K, HDR or SDR, with saved profiles for your usual setups.</p></div>
-    <div class="card"><h3>Your phone never fills up</h3><p>Each piece is deleted from the iPhone only after the Mac confirms it's safely on disk.</p></div>
-    <div class="card"><h3>Keeps going offline</h3><p>Lose the Mac mid-take and recording carries on; the rest is sent as soon as it's back.</p></div>
-    <div class="card"><h3>Direct link</h3><p>Connects straight to the Mac, like AirDrop, even without a Wi-Fi network.</p></div>
-    <div class="card"><h3>Shooting aids</h3><p>Zebras, false colour, focus peaking, histogram, waveform and frame guides.</p></div>
-    <div class="card"><h3>iPhone to iPhone</h3><p>Put a second iPhone in Receive mode and takes land in its Photos or Files.</p></div>
-    <div class="card"><h3>Manual control</h3><p>Exposure, white balance and focus, plus external and stereo microphones.</p></div>
-  </div>
+  <section class="scene drop">
+    <div class="drop-grid wrap">
+      <div class="phone">
+        <img class="scenery" src="img/drop.webp" srcset="img/drop-small.webp 1920w, img/drop.webp 3840w" sizes="(max-width: 940px) 1920px, 3200px" width="3840" height="1640" alt="" loading="lazy">
+      <span class="scrim"></span>
+        <img class="screen" src="img/screen-offline.webp" width="800" height="1738" alt="ShotDrop still recording with no Mac in reach, showing 209 minutes of space left on the iPhone." loading="lazy">
+      </div>
+      <div class="copy">
+        <h2>Wi-Fi drops. Your take doesn’t.</h2>
+        <p>Recording carries on and the footage waits on your iPhone. The rest is sent as soon as your Mac is back.</p>
+        <p>No Wi-Fi at all? Direct link connects the two on their own, the way AirDrop does.</p>
+      </div>
+    </div>
+  </section>
 
-  <h2>Private by design</h2>
-  <p>Your footage goes from your iPhone to your own Mac or iPhone and nowhere else. No account, no cloud, no tracking. <a href="privacy.html">Read the privacy policy</a>.</p>
+  <section class="second wrap">
+    <div class="copy">
+      <h2>No Mac with you? Use another iPhone.</h2>
+      <p class="lead">Put a second iPhone in Receive mode. One films, and the other saves every take to its Photos or Files.</p>
+    </div>
+    <div class="crop"><div class="phone"><img class="screen" src="img/screen-receive.webp" width="800" height="1738" alt="A second iPhone in Receive mode, saving a take from an iPhone 13 Pro as it records." loading="lazy"></div></div>
+  </section>
 
-  <footer>
-    © 2026 Trust Stephen · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a>
-  </footer>
+  <section class="night">
+    <div class="aids wrap">
+      <h2>See the light before it clips</h2>
+      <div class="aids-grid">
+        <img src="img/viewfinder.webp" width="1320" height="916" alt="The viewfinder with zebra stripes over the bright sky beside the sun, a histogram and a waveform." loading="lazy">
+        <dl>
+          <div><dt>Zebras</dt><dd>Stripe anything brighter than the level you set.</dd></div>
+          <div><dt>Histogram, waveform and false colour</dt><dd>Read exposure from the picture, not from how bright your screen is.</dd></div>
+          <div><dt>Focus peaking</dt><dd>Outlines what’s sharp in red.</dd></div>
+          <div><dt>Frame guides</dt><dd>9:16, 4:5, 1:1, 1.85 and 2.39.</dd></div>
+          <div><dt>Manual control</dt><dd>Set exposure, white balance and focus yourself, with live audio meters for external and stereo mics.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="profiles wrap">
+    <div class="copy">
+      <h2>One tap sets the whole camera</h2>
+      <p class="lead">Save a profile for each kind of shoot. It remembers the format, exposure, focus, shooting aids and the folder takes go to.</p>
+    </div>
+    <img src="img/profiles.webp" width="1000" height="699" alt="Three saved profiles: YouTube Talking Head, Cinematic B-Roll and Social Media, each with its own format and folder." loading="lazy">
+  </section>
+
+  <section class="needs wrap">
+    <h2>What you need</h2>
+    <table>
+      <tr><th scope="row">To film</th><td>An iPhone with iOS 17 or later</td></tr>
+      <tr><th scope="row">For ProRes</th><td>iPhone 13 Pro or a later Pro model. The 128 GB iPhone 13 Pro records ProRes in HD only.</td></tr>
+      <tr><th scope="row">To save takes</th><td>A Mac with macOS 15 or later, or a second iPhone</td></tr>
+      <tr><th scope="row">Formats</th><td>ProRes, HEVC or H.264, in HD or 4K, HDR or SDR</td></tr>
+    </table>
+  </section>
+
+  <section class="night">
+    <div class="end wrap">
+      <div>
+        <h2>Your footage stays yours</h2>
+        <p>It goes from your iPhone to your own Mac or iPhone and nowhere else. There’s no account, no cloud and no tracking. <a href="privacy.html">Read the privacy policy</a></p>
+      </div>
+      <div class="get">
+        <a class="button" href="https://github.com/gbeni-wealth/shotdrop-site/releases/latest/download/ShotDrop-mac.zip">Download for Mac</a>
+        <p>Free, for macOS 15 or later.</p>
+      </div>
+    </div>
+  </section>
 </main>
+<footer class="">
+  <div class="site-footer wrap">
+    <span>© 2026 Trust Stephen</span>
+    <nav aria-label="Footer"><a href="./">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  </div>
+</footer>
 </body>
 </html>
